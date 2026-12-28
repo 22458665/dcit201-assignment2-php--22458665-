@@ -1,5 +1,5 @@
 <?php
-// Name: Nana Kwame Owusu-Forfie | Student ID: 22458665 | Question 1
+// Name: Nana Kwame Owusu-Forfie , Student ID: 22458665 , Question 1
 declare(strict_types=1);
 
 class StudentRecord
