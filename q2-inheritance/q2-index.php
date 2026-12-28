@@ -1,5 +1,5 @@
 <?php
-// Name: Nana Kwame Owusu-Forfie | Student ID: 22458665| Question 2
+// Name: Nana Kwame Owusu-Forfie , Student ID: 22458665, Question 2
 declare(strict_types=1);
 
 require_once __DIR__ . '/Product.php';
